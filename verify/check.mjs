@@ -378,6 +378,20 @@ const PAGES = [
     // The title slide's subtitle, present in exactly one language each.
     translates: { lang: "de", shows: ["gezeichnet vom MCP-Server"], hides: ["drawn by the MCP server"], id: "langDe", backId: "langEn" },
     card: true, cardBase: SITE, internalLinks: true },
+  { path: "/talks/flow-pack/", typography: true, storageKeys: true, opensFromFile: true, carriesLang: true, seo: true, noNewTab: true, title: /Your processes, step by step/, lang: "en", sourceLang: "en", wayOut: "../",
+    landing: "../../",
+    transportFits: [320, 350, 360, 390, 393, 414, 430],
+    transportBaseline: [320, 360, 430, 500, 900, 1280],
+    // The README's three linked sources, each linked from slide 1, and the owner's site.
+    links: ["https://blust.ch/", "https://www.omg.org/spec/BPMN/2.0.2/", "https://docs.camunda.io/docs/components/best-practices/modeling/naming-bpmn-elements/", "https://docs.camunda.io/docs/components/best-practices/modeling/creating-readable-process-models/"],
+    slides: 16,
+    fontsLoaded: ["Bricolage Grotesque", "Instrument Sans"], fontsAvailable: true,
+    tokens: true, sky: true, monoScope: true, contrast: true, noFlash: "theme", tokenVersion: true, readoutInvariant: true,
+    fences: [],
+    lockupCollapses: true,
+    // The title slide's subtitle, present in exactly one language each.
+    translates: { lang: "de", shows: ["gezeichnet als BPMN™-Diagramm"], hides: ["drawn as a BPMN™ diagram"], id: "langDe", backId: "langEn" },
+    card: true, cardBase: SITE, internalLinks: true },
 ];
 
 const CHECKS = {
