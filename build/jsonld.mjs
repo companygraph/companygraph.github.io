@@ -77,6 +77,7 @@ export const PAGES = [
   { file: "talks/organization-pack/index.html", head: PAGE_HEAD },
   { file: "talks/landscape-pack/index.html", head: PAGE_HEAD },
   { file: "talks/requirements-pack/index.html", head: PAGE_HEAD },
+  { file: "talks/flow-pack/index.html", head: PAGE_HEAD },
 ];
 
 export function terms(model, repo) {
