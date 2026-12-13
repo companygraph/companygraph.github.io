@@ -1,6 +1,6 @@
 {
-  "commit": "40c5e415d87e4e96f0258e87256cce05296e49cf",
-  "core": "0.71.0",
+  "commit": "9d07e793fa40b7094bdc61e00cf31a7c9218d8ce",
+  "core": "0.75.0",
   "root": "Beacon Systems",
   "rootId": "01a04c7b-6b80-7021-b82c-bfedcb24827f",
   "types": [
@@ -80,6 +80,18 @@
       "type": "feature",
       "folder": "features",
       "owner": null,
+      "singular": false
+    },
+    {
+      "type": "flow",
+      "folder": "flows",
+      "owner": null,
+      "singular": false
+    },
+    {
+      "type": "flow-data-object",
+      "folder": "flow-data-objects",
+      "owner": "flow",
       "singular": false
     },
     {
@@ -223,6 +235,18 @@
     {
       "type": "source",
       "folder": "sources",
+      "owner": null,
+      "singular": false
+    },
+    {
+      "type": "step",
+      "folder": "steps",
+      "owner": "flow",
+      "singular": false
+    },
+    {
+      "type": "step-kind",
+      "folder": "step-kinds",
       "owner": null,
       "singular": false
     },
@@ -1892,6 +1916,1455 @@
       "path": "example/model/features/usage-reporting.md"
     },
     {
+      "id": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "address": "flows/build-a-change",
+      "type": "flow",
+      "name": "Build a change",
+      "tagline": "Starts when a specification is approved and ends when the reviewed change and its draft page are handed to release.",
+      "fields": {
+        "id": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+        "source": "Local"
+      },
+      "sections": [
+        {
+          "heading": "Realizes",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Type",
+                "Entity",
+                "Owner"
+              ],
+              "rows": [
+                [
+                  "phase",
+                  "Build",
+                  "Delivery"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Type",
+              "Entity",
+              "Owner"
+            ],
+            "rows": [
+              [
+                "phase",
+                "Build",
+                "Delivery"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": null,
+      "path": "example/model/flows/build-a-change/build-a-change.md"
+    },
+    {
+      "id": "01a26a19-5177-7cf6-a337-5bace9d509c7",
+      "address": "flows/build-a-change/flow-data-objects/draft-page",
+      "type": "flow-data-object",
+      "name": "Draft page",
+      "tagline": "The customer-facing description of what changed, unpublished.",
+      "fields": {
+        "id": "01a26a19-5177-7cf6-a337-5bace9d509c7",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/flow-data-objects/draft-page.md"
+    },
+    {
+      "id": "01a26a19-513e-7a21-97f2-a7129a1c7df6",
+      "address": "flows/build-a-change/flow-data-objects/review-findings",
+      "type": "flow-data-object",
+      "name": "Review findings",
+      "tagline": "What the reviewer found wrong with one change, ranked by severity.",
+      "fields": {
+        "id": "01a26a19-513e-7a21-97f2-a7129a1c7df6",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/flow-data-objects/review-findings.md"
+    },
+    {
+      "id": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "address": "flows/build-a-change/flow-data-objects/reviewed-change",
+      "type": "flow-data-object",
+      "name": "Reviewed change",
+      "tagline": "The commits on a branch that make the change, with the suite's result on them.",
+      "fields": {
+        "id": "01a26a19-5104-7033-9abe-8f072dd26c51",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/flow-data-objects/reviewed-change.md"
+    },
+    {
+      "id": "01a26a19-50cb-7a9a-90b5-b95432731f50",
+      "address": "flows/build-a-change/flow-data-objects/specification",
+      "type": "flow-data-object",
+      "name": "Specification",
+      "tagline": "What the change must do, the approach chosen and what was left out, as approved.",
+      "fields": {
+        "id": "01a26a19-50cb-7a9a-90b5-b95432731f50",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/flow-data-objects/specification.md"
+    },
+    {
+      "id": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+      "address": "flows/build-a-change/steps/change-handed-to-release",
+      "type": "step",
+      "name": "Change handed to release",
+      "tagline": "The reviewed change and its draft page are with release, which takes them from here.",
+      "fields": {
+        "id": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+        "source": "Local",
+        "kind": "Message sent"
+      },
+      "sections": [
+        {
+          "heading": "Sends",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Type",
+                "Entity",
+                "Owner",
+                "Message"
+              ],
+              "rows": [
+                [
+                  "step",
+                  "Release requested",
+                  "Publish a release",
+                  "Reviewed change"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Type",
+              "Entity",
+              "Owner",
+              "Message"
+            ],
+            "rows": [
+              [
+                "step",
+                "Release requested",
+                "Publish a release",
+                "Reviewed change"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/change-handed-to-release.md"
+    },
+    {
+      "id": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "address": "flows/build-a-change/steps/fix-the-findings",
+      "type": "step",
+      "name": "Fix the findings",
+      "tagline": "The engineer resolves every finding on the branch, or records why it stands.",
+      "fields": {
+        "id": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Backend Engineer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Run the suite",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Run the suite",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Review findings",
+                  "reads"
+                ],
+                [
+                  "Reviewed change",
+                  "reads"
+                ],
+                [
+                  "Reviewed change",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Review findings",
+                "reads"
+              ],
+              [
+                "Reviewed change",
+                "reads"
+              ],
+              [
+                "Reviewed change",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/fix-the-findings.md"
+    },
+    {
+      "id": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "address": "flows/build-a-change/steps/read-the-draft-page",
+      "type": "step",
+      "name": "Read the draft page",
+      "tagline": "The reviewer reads the draft page against what the change actually does.",
+      "fields": {
+        "id": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Reviewer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Change handed to release",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Change handed to release",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Draft page",
+                  "reads"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Draft page",
+                "reads"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/read-the-draft-page.md"
+    },
+    {
+      "id": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "address": "flows/build-a-change/steps/review-the-change",
+      "type": "step",
+      "name": "Review the change",
+      "tagline": "The reviewer reads the diff against the specification and returns what it found, ranked by severity.",
+      "fields": {
+        "id": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Reviewer",
+        "question": "Change accepted?"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Write the draft page",
+                  "yes"
+                ],
+                [
+                  "Fix the findings",
+                  "no"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Write the draft page",
+                "yes"
+              ],
+              [
+                "Fix the findings",
+                "no"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Reviewed change",
+                  "reads"
+                ],
+                [
+                  "Review findings",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Reviewed change",
+                "reads"
+              ],
+              [
+                "Review findings",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/review-the-change.md"
+    },
+    {
+      "id": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "address": "flows/build-a-change/steps/run-the-suite",
+      "type": "step",
+      "name": "Run the suite",
+      "tagline": "The build server runs every test against the branch and reports what passed and what failed.",
+      "fields": {
+        "id": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+        "source": "Local",
+        "kind": "Automated step",
+        "lane": "Build server"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Review the change",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Review the change",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Reviewed change",
+                  "reads"
+                ],
+                [
+                  "Reviewed change",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Reviewed change",
+                "reads"
+              ],
+              [
+                "Reviewed change",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/run-the-suite.md"
+    },
+    {
+      "id": "01a26a19-4ef5-7bf2-8194-dec7a3e771cd",
+      "address": "flows/build-a-change/steps/specification-approved",
+      "type": "step",
+      "name": "Specification approved",
+      "tagline": "The specification has left Specify, and the change it describes can be written.",
+      "fields": {
+        "id": "01a26a19-4ef5-7bf2-8194-dec7a3e771cd",
+        "source": "Local",
+        "kind": "Start"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Write the change",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Write the change",
+                ""
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/specification-approved.md"
+    },
+    {
+      "id": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "address": "flows/build-a-change/steps/write-the-change",
+      "type": "step",
+      "name": "Write the change",
+      "tagline": "The engineer writes the failing test, then the change that passes it, on a branch off the main line.",
+      "fields": {
+        "id": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Backend Engineer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Run the suite",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Run the suite",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Specification",
+                  "reads"
+                ],
+                [
+                  "Reviewed change",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Specification",
+                "reads"
+              ],
+              [
+                "Reviewed change",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/write-the-change.md"
+    },
+    {
+      "id": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "address": "flows/build-a-change/steps/write-the-draft-page",
+      "type": "step",
+      "name": "Write the draft page",
+      "tagline": "The engineer drafts the customer-facing page from the specification.",
+      "fields": {
+        "id": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Backend Engineer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Read the draft page",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Read the draft page",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Specification",
+                  "reads"
+                ],
+                [
+                  "Draft page",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Specification",
+                "reads"
+              ],
+              [
+                "Draft page",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "path": "example/model/flows/build-a-change/steps/write-the-draft-page.md"
+    },
+    {
+      "id": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "address": "flows/credit-a-charge",
+      "type": "flow",
+      "name": "Credit a charge",
+      "tagline": "Starts when a customer disputes a charge and ends when they hold a credit note or the reason there is none.",
+      "fields": {
+        "id": "01a26a19-537f-7405-ac69-458c39ecfad4",
+        "source": "Local",
+        "features": [
+          "Credit notes"
+        ]
+      },
+      "sections": [],
+      "owner": null,
+      "path": "example/model/flows/credit-a-charge/credit-a-charge.md"
+    },
+    {
+      "id": "01a26a19-550d-7fda-8eea-6427e8c2f0e3",
+      "address": "flows/credit-a-charge/flow-data-objects/credit-note",
+      "type": "flow-data-object",
+      "name": "Credit note",
+      "tagline": "The credit note issued against the disputed invoice, computed from the corrected usage or the corrected rule.",
+      "fields": {
+        "id": "01a26a19-550d-7fda-8eea-6427e8c2f0e3",
+        "source": "Local",
+        "realizes": "Credit note"
+      },
+      "sections": [],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/flow-data-objects/credit-note.md"
+    },
+    {
+      "id": "01a26a19-54d6-7832-9839-0079c3897052",
+      "address": "flows/credit-a-charge/flow-data-objects/disputed-invoice",
+      "type": "flow-data-object",
+      "name": "Disputed invoice",
+      "tagline": "An issued invoice a customer disputes a charge on, as it was issued.",
+      "fields": {
+        "id": "01a26a19-54d6-7832-9839-0079c3897052",
+        "source": "Local",
+        "realizes": "Invoice"
+      },
+      "sections": [],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/flow-data-objects/disputed-invoice.md"
+    },
+    {
+      "id": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "address": "flows/credit-a-charge/steps/check-the-charge",
+      "type": "step",
+      "name": "Check the charge",
+      "tagline": "The billing desk reads the disputed line against the usage the invoice read and the rule it applied.",
+      "fields": {
+        "id": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Billing desk",
+        "question": "Charge wrong?"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Issue the credit note",
+                  "yes"
+                ],
+                [
+                  "Request declined",
+                  "no"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Issue the credit note",
+                "yes"
+              ],
+              [
+                "Request declined",
+                "no"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Disputed invoice",
+                  "reads"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Disputed invoice",
+                "reads"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/steps/check-the-charge.md"
+    },
+    {
+      "id": "01a26a19-5463-733c-bd9f-0d64cd2db899",
+      "address": "flows/credit-a-charge/steps/credit-note-sent",
+      "type": "step",
+      "name": "Credit note sent",
+      "tagline": "The customer holds the credit note and can read what changed and why.",
+      "fields": {
+        "id": "01a26a19-5463-733c-bd9f-0d64cd2db899",
+        "source": "Local",
+        "kind": "Message sent",
+        "message-to": "Customer",
+        "message": "Credit note"
+      },
+      "sections": [],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/steps/credit-note-sent.md"
+    },
+    {
+      "id": "01a26a19-53b8-7df1-a797-a14509a58ce5",
+      "address": "flows/credit-a-charge/steps/credit-requested",
+      "type": "step",
+      "name": "Credit requested",
+      "tagline": "A customer has told the billing desk that a charge on their invoice is wrong.",
+      "fields": {
+        "id": "01a26a19-53b8-7df1-a797-a14509a58ce5",
+        "source": "Local",
+        "kind": "Message received",
+        "message-from": "Customer",
+        "message": "Credit request"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Check the charge",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Check the charge",
+                ""
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/steps/credit-requested.md"
+    },
+    {
+      "id": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "address": "flows/credit-a-charge/steps/issue-the-credit-note",
+      "type": "step",
+      "name": "Issue the credit note",
+      "tagline": "The billing desk issues a credit note against the invoice, which stays as it was issued.",
+      "fields": {
+        "id": "01a26a19-5429-7cc8-8642-762b380bfd62",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Billing desk"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Credit note sent",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Credit note sent",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Disputed invoice",
+                  "reads"
+                ],
+                [
+                  "Credit note",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Disputed invoice",
+                "reads"
+              ],
+              [
+                "Credit note",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/steps/issue-the-credit-note.md"
+    },
+    {
+      "id": "01a26a19-549d-74d8-b557-3387e5fda5c2",
+      "address": "flows/credit-a-charge/steps/request-declined",
+      "type": "step",
+      "name": "Request declined",
+      "tagline": "The customer is told why the charge stands, and no credit note is issued.",
+      "fields": {
+        "id": "01a26a19-549d-74d8-b557-3387e5fda5c2",
+        "source": "Local",
+        "kind": "Message sent",
+        "message-to": "Customer",
+        "message": "Refusal with its reason"
+      },
+      "sections": [],
+      "owner": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "path": "example/model/flows/credit-a-charge/steps/request-declined.md"
+    },
+    {
+      "id": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "address": "flows/publish-a-release",
+      "type": "flow",
+      "name": "Publish a release",
+      "tagline": "Starts when a reviewed change is handed over and ends when it runs for users and its page is live.",
+      "fields": {
+        "id": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+        "source": "Local"
+      },
+      "sections": [
+        {
+          "heading": "Realizes",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Type",
+                "Entity",
+                "Owner"
+              ],
+              "rows": [
+                [
+                  "phase",
+                  "Release",
+                  "Delivery"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Type",
+              "Entity",
+              "Owner"
+            ],
+            "rows": [
+              [
+                "phase",
+                "Release",
+                "Delivery"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": null,
+      "path": "example/model/flows/publish-a-release/publish-a-release.md"
+    },
+    {
+      "id": "01a26a19-5344-749b-a75a-a0027cd1fdd9",
+      "address": "flows/publish-a-release/flow-data-objects/published-page",
+      "type": "flow-data-object",
+      "name": "Published page",
+      "tagline": "The page describing the change, live on the customer site.",
+      "fields": {
+        "id": "01a26a19-5344-749b-a75a-a0027cd1fdd9",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/flow-data-objects/published-page.md"
+    },
+    {
+      "id": "01a26a19-530a-7cb7-8470-5809a1b6dadb",
+      "address": "flows/publish-a-release/flow-data-objects/released-change",
+      "type": "flow-data-object",
+      "name": "Released change",
+      "tagline": "The change merged into the main line and tagged, as it runs for users.",
+      "fields": {
+        "id": "01a26a19-530a-7cb7-8470-5809a1b6dadb",
+        "source": "Local"
+      },
+      "sections": [],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/flow-data-objects/released-change.md"
+    },
+    {
+      "id": "01a26a19-52d2-72d1-aef1-bb562766dc53",
+      "address": "flows/publish-a-release/steps/change-released",
+      "type": "step",
+      "name": "Change released",
+      "tagline": "The change runs for users, and its page is live.",
+      "fields": {
+        "id": "01a26a19-52d2-72d1-aef1-bb562766dc53",
+        "source": "Local",
+        "kind": "End"
+      },
+      "sections": [],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/steps/change-released.md"
+    },
+    {
+      "id": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "address": "flows/publish-a-release/steps/merge-and-tag-the-release",
+      "type": "step",
+      "name": "Merge and tag the release",
+      "tagline": "The reviewer merges the branch into the main line and tags the release.",
+      "fields": {
+        "id": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Reviewer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Publish the page",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Publish the page",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Released change",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Released change",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/steps/merge-and-tag-the-release.md"
+    },
+    {
+      "id": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "address": "flows/publish-a-release/steps/publish-the-page",
+      "type": "step",
+      "name": "Publish the page",
+      "tagline": "The reviewer puts the page describing the change live on the customer site, once the change is released.",
+      "fields": {
+        "id": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Reviewer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Watch the release",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Watch the release",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Published page",
+                  "writes"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Published page",
+                "writes"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/steps/publish-the-page.md"
+    },
+    {
+      "id": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+      "address": "flows/publish-a-release/steps/release-requested",
+      "type": "step",
+      "name": "Release requested",
+      "tagline": "A reviewed change and its draft page have been handed over for release.",
+      "fields": {
+        "id": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+        "source": "Local",
+        "kind": "Message received"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Merge and tag the release",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Merge and tag the release",
+                ""
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/steps/release-requested.md"
+    },
+    {
+      "id": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "address": "flows/publish-a-release/steps/watch-the-release",
+      "type": "step",
+      "name": "Watch the release",
+      "tagline": "The reviewer watches the platform until real traffic has exercised the change.",
+      "fields": {
+        "id": "01a26a19-5296-726c-aafd-5df57f656a5b",
+        "source": "Local",
+        "kind": "Task",
+        "lane": "Reviewer"
+      },
+      "sections": [
+        {
+          "heading": "Leads to",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Step",
+                "When"
+              ],
+              "rows": [
+                [
+                  "Change released",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Step",
+              "When"
+            ],
+            "rows": [
+              [
+                "Change released",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Data",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Data object",
+                "Access"
+              ],
+              "rows": [
+                [
+                  "Released change",
+                  "reads"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Data object",
+              "Access"
+            ],
+            "rows": [
+              [
+                "Released change",
+                "reads"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "path": "example/model/flows/publish-a-release/steps/watch-the-release.md"
+    },
+    {
       "id": "01a1152c-379b-73e1-b7e3-e6cc8ff183be",
       "address": "group-kinds/department",
       "type": "group-kind",
@@ -2952,7 +4425,7 @@
         },
         {
           "heading": "Activities",
-          "text": "### Code\n\n1. Write the failing test, then the change that passes it.\n2. Hand the diff to the Reviewer with the specification beside it.\n3. Resolve every finding, or record why it stands.\n\n### Docs\n\n1. Draft the page from the specification.\n2. Have the Reviewer read it against what the change actually does.",
+          "text": "### Code\n\n1. Write the failing test, then the change that passes it.\n2. Run the suite on the branch.\n3. Hand the diff to the Reviewer with the specification beside it.\n4. Resolve every finding, or record why it stands.\n\n### Docs\n\n1. Draft the page from the specification.\n2. Have the Reviewer read it against what the change actually does.",
           "tables": []
         },
         {
@@ -4816,7 +6289,7 @@
       "address": "seats/reviewer",
       "type": "seat",
       "name": "Reviewer",
-      "tagline": "The seat that reads one change against what was asked, returns findings with a severity and changes nothing.",
+      "tagline": "The seat that reads one change against what was asked, returns findings with a severity and leaves the change itself as it was written.",
       "fields": {
         "id": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
         "source": "Local",
@@ -4985,6 +6458,132 @@
       "sections": [],
       "owner": null,
       "path": "example/model/sources/local.md"
+    },
+    {
+      "id": "01a26a19-4da4-7a2d-8162-1622d97aba71",
+      "address": "step-kinds/automated-step",
+      "type": "step-kind",
+      "name": "Automated step",
+      "tagline": "Work a system does with nobody at the keyboard.",
+      "fields": {
+        "id": "01a26a19-4da4-7a2d-8162-1622d97aba71",
+        "source": "Local",
+        "element": "service-task"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "A step a system does on its own once the flow reaches it, such as the build server running the suite. A step where a person sets a system going and reads what it says is a task, because the person answers for it.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/automated-step.md"
+    },
+    {
+      "id": "01a26a19-4e4c-70ac-a990-8b242492702b",
+      "address": "step-kinds/end",
+      "type": "step-kind",
+      "name": "End",
+      "tagline": "Where a flow has done what it was started for.",
+      "fields": {
+        "id": "01a26a19-4e4c-70ac-a990-8b242492702b",
+        "source": "Local",
+        "element": "end-event"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "The moment a flow has reached what it was started for and nobody outside it has to be told, such as a change running for users. An end that tells another party what came of the flow is a message sent.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/end.md"
+    },
+    {
+      "id": "01a26a19-4e15-734c-a667-71133240bf39",
+      "address": "step-kinds/message-received",
+      "type": "step-kind",
+      "name": "Message received",
+      "tagline": "A message from another party that sets a flow going.",
+      "fields": {
+        "id": "01a26a19-4e15-734c-a667-71133240bf39",
+        "source": "Local",
+        "element": "message-start-event"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "The moment a flow begins because another flow or someone outside the company has told it something, such as a customer disputing a charge. A flow that begins on a state reached inside the company begins with a start instead.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/message-received.md"
+    },
+    {
+      "id": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+      "address": "step-kinds/message-sent",
+      "type": "step-kind",
+      "name": "Message sent",
+      "tagline": "Where a flow ends by telling another party what came of it.",
+      "fields": {
+        "id": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+        "source": "Local",
+        "element": "message-end-event"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "The moment a flow ends by telling another flow or someone outside the company what came of it, such as a customer receiving a credit note. A flow that ends with nobody to tell ends with an end, and a message a person sends while the work goes on is part of a task.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/message-sent.md"
+    },
+    {
+      "id": "01a26a19-4ddd-7b29-9dbc-d546ff654a8f",
+      "address": "step-kinds/start",
+      "type": "step-kind",
+      "name": "Start",
+      "tagline": "What sets a flow going, where no message does.",
+      "fields": {
+        "id": "01a26a19-4ddd-7b29-9dbc-d546ff654a8f",
+        "source": "Local",
+        "element": "start-event"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "The moment a flow begins because something inside the company has reached a state, such as a specification being approved. A flow that begins because another party tells it something begins with a message received instead.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/start.md"
+    },
+    {
+      "id": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "address": "step-kinds/task",
+      "type": "step-kind",
+      "name": "Task",
+      "tagline": "Work a person does in one sitting.",
+      "fields": {
+        "id": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+        "source": "Local",
+        "element": "task"
+      },
+      "sections": [
+        {
+          "heading": "What it means",
+          "text": "A step a person in the company does from picking it up to handing on what came of it, such as writing a change or checking a charge. Work a system does on its own is an automated step, and the moment a flow starts or ends is a start, an end or a message.",
+          "tables": []
+        }
+      ],
+      "owner": null,
+      "path": "example/model/step-kinds/task.md"
     },
     {
       "id": "01a10523-7383-700a-9eec-4c21a13dfcb4",
@@ -8068,6 +9667,690 @@
     },
     {
       "from": "01a17b8e-0a98-7c35-8952-3016e0a011a9",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4da4-7a2d-8162-1622d97aba71",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4ddd-7b29-9dbc-d546ff654a8f",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4e15-734c-a667-71133240bf39",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4e4c-70ac-a990-8b242492702b",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "to": "01a0a8c7-74d8-774b-ad7c-383aad1f52ec",
+      "via": "Realizes.Entity",
+      "attrs": {
+        "Type": "phase",
+        "Owner": "Delivery"
+      }
+    },
+    {
+      "from": "01a26a19-4ebd-797a-bae0-5bb188ecb34a",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4ef5-7bf2-8194-dec7a3e771cd",
+      "to": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-4ef5-7bf2-8194-dec7a3e771cd",
+      "to": "01a26a19-4ddd-7b29-9dbc-d546ff654a8f",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4ef5-7bf2-8194-dec7a3e771cd",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a26a19-50cb-7a9a-90b5-b95432731f50",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f2d-7a9c-8a39-bd5e74372c70",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "to": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "to": "01a26a19-4da4-7a2d-8162-1622d97aba71",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a26a19-513e-7a21-97f2-a7129a1c7df6",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": "no"
+      }
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": "yes"
+      }
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4f9e-72ca-b3f2-fc7bcc69a5ea",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a26a19-513e-7a21-97f2-a7129a1c7df6",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a26a19-4f66-7d5e-a8a3-9a42fb453bf9",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-4fe1-7cfd-bbd8-4fa13abec327",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a26a19-50cb-7a9a-90b5-b95432731f50",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a26a19-5177-7cf6-a337-5bace9d509c7",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-501a-77bf-a1f3-4726ea9088f8",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "to": "01a26a19-5177-7cf6-a337-5bace9d509c7",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "to": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5054-785f-bb0e-9084a4e7968d",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+      "to": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+      "via": "Sends.Entity",
+      "attrs": {
+        "Type": "step",
+        "Owner": "Publish a release",
+        "Message": "Reviewed change"
+      }
+    },
+    {
+      "from": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+      "to": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-50cb-7a9a-90b5-b95432731f50",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5104-7033-9abe-8f072dd26c51",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-513e-7a21-97f2-a7129a1c7df6",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5177-7cf6-a337-5bace9d509c7",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "to": "01a0a8c7-74d8-7361-97d6-5f56164eff80",
+      "via": "Realizes.Entity",
+      "attrs": {
+        "Type": "phase",
+        "Owner": "Delivery"
+      }
+    },
+    {
+      "from": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+      "to": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+      "to": "01a26a19-4e15-734c-a667-71133240bf39",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-51e7-7964-9fed-96aff3003cf2",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "to": "01a26a19-530a-7cb7-8470-5809a1b6dadb",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "to": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5220-7fbb-bde7-af8304545b3f",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "to": "01a26a19-5344-749b-a75a-a0027cd1fdd9",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "to": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-525e-74d1-92ad-4dd9985bec78",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "to": "01a26a19-530a-7cb7-8470-5809a1b6dadb",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "to": "01a26a19-52d2-72d1-aef1-bb562766dc53",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "lane",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5296-726c-aafd-5df57f656a5b",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-52d2-72d1-aef1-bb562766dc53",
+      "to": "01a26a19-4e4c-70ac-a990-8b242492702b",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-52d2-72d1-aef1-bb562766dc53",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-530a-7cb7-8470-5809a1b6dadb",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5344-749b-a75a-a0027cd1fdd9",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "to": "01a0c25c-19f8-776c-ba20-82b391bc6e7a",
+      "via": "features",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-537f-7405-ac69-458c39ecfad4",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-53b8-7df1-a797-a14509a58ce5",
+      "to": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-53b8-7df1-a797-a14509a58ce5",
+      "to": "01a26a19-4e15-734c-a667-71133240bf39",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-53b8-7df1-a797-a14509a58ce5",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "to": "01a26a19-54d6-7832-9839-0079c3897052",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "to": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": "yes"
+      }
+    },
+    {
+      "from": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "to": "01a26a19-549d-74d8-b557-3387e5fda5c2",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": "no"
+      }
+    },
+    {
+      "from": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-53f0-7eee-ac53-c550f4e38403",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "to": "01a26a19-54d6-7832-9839-0079c3897052",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "reads"
+      }
+    },
+    {
+      "from": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "to": "01a26a19-550d-7fda-8eea-6427e8c2f0e3",
+      "via": "Data.Data object",
+      "attrs": {
+        "Access": "writes"
+      }
+    },
+    {
+      "from": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "to": "01a26a19-5463-733c-bd9f-0d64cd2db899",
+      "via": "Leads to.Step",
+      "attrs": {
+        "When": ""
+      }
+    },
+    {
+      "from": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "to": "01a26a19-4d69-7099-a8c3-b797bf4744e3",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5429-7cc8-8642-762b380bfd62",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5463-733c-bd9f-0d64cd2db899",
+      "to": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-5463-733c-bd9f-0d64cd2db899",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-549d-74d8-b557-3387e5fda5c2",
+      "to": "01a26a19-4e85-7bfd-848d-7f99e7e5d093",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-549d-74d8-b557-3387e5fda5c2",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-54d6-7832-9839-0079c3897052",
+      "to": "01a0c233-ae50-79f4-bba5-989d5353e0e6",
+      "via": "realizes",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-54d6-7832-9839-0079c3897052",
+      "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-550d-7fda-8eea-6427e8c2f0e3",
+      "to": "01a0c25c-19f8-76b2-92d0-ed85a91331b4",
+      "via": "realizes",
+      "attrs": {}
+    },
+    {
+      "from": "01a26a19-550d-7fda-8eea-6427e8c2f0e3",
       "to": "01a03a3a-5eb8-7ba4-a6bd-79f024667d98",
       "via": "source",
       "attrs": {}
