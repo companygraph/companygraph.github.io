@@ -126,5 +126,40 @@
       "element": "Reference_01a26e33-22a8-7323-b7f7-668c00a35c2d_01a26e33-2868-7d7a-932d-5f52b522f6cd",
       "id": "01a26e33-2868-7d7a-932d-5f52b522f6cd"
     }
-  ]
+  ],
+  "success": {
+    "ways": [
+      {
+        "end": "01a26e33-2418-7ecb-ba17-c7a628329112",
+        "steps": [
+          "01a26e33-1b85-76ef-8592-efd89ec07a5b",
+          "01a26e33-1ce9-760e-a624-4bd2371c5a2d",
+          "01a26e33-1e4b-76f3-8b10-1258936f88fc",
+          "01a26e33-1faf-7f81-b641-ff71fe7c11ce",
+          "01a26e33-211c-74ce-bc83-3f5998bbb009",
+          "01a26e33-22a8-7323-b7f7-668c00a35c2d",
+          "01a26e33-2418-7ecb-ba17-c7a628329112"
+        ]
+      }
+    ],
+    "elements": [
+      "Step_01a26e33-1b85-76ef-8592-efd89ec07a5b",
+      "Gateway_01a26e33-1ce9-760e-a624-4bd2371c5a2d_before",
+      "Step_01a26e33-1ce9-760e-a624-4bd2371c5a2d",
+      "Step_01a26e33-1e4b-76f3-8b10-1258936f88fc",
+      "Step_01a26e33-1faf-7f81-b641-ff71fe7c11ce",
+      "Step_01a26e33-211c-74ce-bc83-3f5998bbb009",
+      "Step_01a26e33-22a8-7323-b7f7-668c00a35c2d",
+      "Gateway_01a26e33-22a8-7323-b7f7-668c00a35c2d_after",
+      "Step_01a26e33-2418-7ecb-ba17-c7a628329112",
+      "Sequence_Step_01a26e33-1b85-76ef-8592-efd89ec07a5b_Gateway_01a26e33-1ce9-760e-a624-4bd2371c5a2d_before",
+      "Sequence_Gateway_01a26e33-1ce9-760e-a624-4bd2371c5a2d_before_Step_01a26e33-1ce9-760e-a624-4bd2371c5a2d",
+      "Sequence_Step_01a26e33-1ce9-760e-a624-4bd2371c5a2d_Step_01a26e33-1e4b-76f3-8b10-1258936f88fc",
+      "Sequence_Step_01a26e33-1e4b-76f3-8b10-1258936f88fc_Step_01a26e33-1faf-7f81-b641-ff71fe7c11ce",
+      "Sequence_Step_01a26e33-1faf-7f81-b641-ff71fe7c11ce_Step_01a26e33-211c-74ce-bc83-3f5998bbb009",
+      "Sequence_Step_01a26e33-211c-74ce-bc83-3f5998bbb009_Step_01a26e33-22a8-7323-b7f7-668c00a35c2d",
+      "Sequence_Step_01a26e33-22a8-7323-b7f7-668c00a35c2d_Gateway_01a26e33-22a8-7323-b7f7-668c00a35c2d_after",
+      "Sequence_Gateway_01a26e33-22a8-7323-b7f7-668c00a35c2d_after_Step_01a26e33-2418-7ecb-ba17-c7a628329112"
+    ]
+  }
 }

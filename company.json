@@ -1,6 +1,6 @@
 {
-  "commit": "c2d0871ef4d5c442898bc16561f5c2075892f992",
-  "core": "0.75.0",
+  "commit": "71b736bd41c13ac1845a24a393372c2da3247a00",
+  "core": "0.76.0",
   "root": "CompanyGraph",
   "rootId": "01a0c152-e370-71a3-8bba-4bf6458989e1",
   "types": [
@@ -22553,7 +22553,8 @@
         "id": "01a26e07-e613-7e9b-b378-64ea72feee23",
         "source": "Local",
         "kind": "End",
-        "lane": "Visitor"
+        "lane": "Visitor",
+        "outcome": "success"
       },
       "sections": [
         {
@@ -23661,7 +23662,8 @@
         "id": "01a26e88-65e3-7273-91f7-24de009afe3f",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e88-5b67-70bb-8f34-3abb4e2ef79a",
@@ -24064,7 +24066,8 @@
         "id": "01a26e54-547a-71ad-baf4-081013494b60",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e54-4a76-7618-9414-3568c8cc880b",
@@ -24523,7 +24526,8 @@
         "id": "01a26e30-436a-71f6-83c8-6b738b16fac9",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e30-3a6b-7344-8291-b7aa14b03197",
@@ -25459,7 +25463,8 @@
         "id": "01a26e97-2f06-7540-bf7f-1d365aa752a8",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e97-2242-7002-87ac-82dea0619577",
@@ -25624,7 +25629,8 @@
         "id": "01a26e99-8198-7a6e-acb3-bca2aa6d712b",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e99-7788-781f-9aaf-dbb922e67f31",
@@ -26244,7 +26250,8 @@
         "id": "01a26e93-07dd-7277-86ad-585fe4e35083",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e92-f3fd-7ec2-94e5-dea99add27db",
@@ -26948,7 +26955,8 @@
         "id": "01a26e9c-84c5-7d9a-a2c8-2169c875b7bb",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e9c-78fa-7971-bea3-9b942b7195d8",
@@ -27459,7 +27467,8 @@
         "id": "01a26e72-5cb9-7f2d-b737-2ea1ab702225",
         "source": "Local",
         "kind": "End",
-        "lane": "Controller"
+        "lane": "Controller",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e72-5124-7c51-b3e5-dbaadda5ff08",
@@ -28207,7 +28216,8 @@
         "id": "01a26e72-6429-7ce9-ab9e-4961b851a9e1",
         "source": "Local",
         "kind": "End",
-        "lane": "Writer"
+        "lane": "Writer",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e72-5124-7c51-b3e5-dbaadda5ff08",
@@ -28477,7 +28487,8 @@
         "id": "01a26e74-f280-7648-9ab0-47a0ae8a1dbf",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e74-e526-7d0c-889f-3e89ffab634f",
@@ -29267,7 +29278,8 @@
         "id": "01a26e12-b3ac-74f1-8345-5f214b835153",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e12-fc25-7492-9ad4-d4953b15da36",
@@ -30163,7 +30175,8 @@
         "id": "01a26e1d-697b-708e-88c0-6952d2b43491",
         "source": "Local",
         "kind": "End",
-        "lane": "Contributor"
+        "lane": "Contributor",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e1d-5f8f-7a9c-b627-9728c8ee1197",
@@ -30992,7 +31005,8 @@
         "id": "01a26e70-0c18-7c94-b2e0-d3bc0d09968c",
         "source": "Local",
         "kind": "End",
-        "lane": "Planner"
+        "lane": "Planner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e6f-fce4-7ba3-9364-090b88431308",
@@ -31637,7 +31651,8 @@
         "id": "01a26e50-e522-75ae-a8f5-91d5feda507c",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e50-dd84-74ec-af8b-4f0ccd18be68",
@@ -32026,7 +32041,8 @@
         "id": "01a26e7b-e0ca-7da6-8e3d-e2ea2f71e871",
         "source": "Local",
         "kind": "End",
-        "lane": "Requestor"
+        "lane": "Requestor",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e7b-d435-7c50-8b24-ef3b1e5d093b",
@@ -32275,7 +32291,8 @@
         "id": "01a26e33-2418-7ecb-ba17-c7a628329112",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e33-1a15-776b-9fa3-0a3f74f259df",
@@ -32793,7 +32810,8 @@
         "id": "01a26e60-ee03-7f21-8eec-46246aa823a1",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e60-e25e-7668-b371-f03567e0acb2",
@@ -33531,7 +33549,8 @@
         "id": "01a26e6d-6728-7c6f-9719-5a728c177227",
         "source": "Local",
         "kind": "End",
-        "lane": "Specifier"
+        "lane": "Specifier",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e6d-5562-7203-9d43-4e13c295e705",
@@ -34155,7 +34174,8 @@
         "id": "01a26e6d-65b6-7c76-99cc-2d15a96a70fa",
         "source": "Local",
         "kind": "End",
-        "lane": "Specifier"
+        "lane": "Specifier",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e6d-5562-7203-9d43-4e13c295e705",
@@ -34636,7 +34656,8 @@
         "id": "01a26e4e-bc17-728d-bf2b-cf94c14562e5",
         "source": "Local",
         "kind": "End",
-        "lane": "Surveyor"
+        "lane": "Surveyor",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e4e-b4c9-7547-978d-95f0cfea278e",
@@ -34964,7 +34985,8 @@
         "id": "01a26e3b-0a2e-73c8-9587-b03d2b3b56d8",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e3a-fff6-7e5f-8042-f4b9b993cd71",
@@ -35595,7 +35617,8 @@
         "id": "01a26e85-e943-784c-a1e5-08be23c70897",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e85-dfdf-7397-b2b9-5206333b1327",
@@ -36436,7 +36459,8 @@
         "id": "01a26e81-a746-7a6b-84f9-c11be8deb3e2",
         "source": "Local",
         "kind": "End",
-        "lane": "Owner"
+        "lane": "Owner",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26e81-9def-7f07-a292-24a6fcd2dae0",
@@ -54330,6 +54354,26 @@
       "sections": [],
       "owner": null,
       "path": "model/stored-items/chat-size.md"
+    },
+    {
+      "id": "01a27565-85df-7115-9e51-8255b91e518f",
+      "address": "stored-items/chat-success",
+      "type": "stored-item",
+      "name": "chat-success",
+      "tagline": "Whether the visitor turned off the green success path on a flow's diagram.",
+      "fields": {
+        "id": "01a27565-85df-7115-9e51-8255b91e518f",
+        "source": "Local",
+        "mechanism": "local-storage",
+        "necessity": "optional",
+        "duration": "Until the visitor clears it",
+        "surfaces": [
+          "chat.companygraph.io chat"
+        ]
+      },
+      "sections": [],
+      "owner": null,
+      "path": "model/stored-items/chat-success.md"
     },
     {
       "id": "01a107ef-8630-795e-b6f6-7a2cb3cce906",
@@ -82549,6 +82593,18 @@
       "from": "01a26e9c-8631-7d7f-89c1-1dc8730ad0f7",
       "to": "01a0c152-e370-7dbf-b79c-07c40a85b742",
       "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-85df-7115-9e51-8255b91e518f",
+      "to": "01a0c152-e370-7dbf-b79c-07c40a85b742",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-85df-7115-9e51-8255b91e518f",
+      "to": "01a0c9f6-5458-7276-aae9-86088e4eb1e0",
+      "via": "surfaces",
       "attrs": {}
     }
   ],

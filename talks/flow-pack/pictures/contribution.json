@@ -142,5 +142,49 @@
       "element": "Step_01a26e97-3090-7218-8040-d70ddcc9fbe1",
       "id": "01a26e97-3090-7218-8040-d70ddcc9fbe1"
     }
-  ]
+  ],
+  "success": {
+    "ways": [
+      {
+        "end": "01a26e97-2f06-7540-bf7f-1d365aa752a8",
+        "steps": [
+          "01a26e97-23dd-7a4e-b216-5ea358511d92",
+          "01a26e97-2562-79ad-9fce-d03b1f69d1be",
+          "01a26e97-26e1-7aab-bcb9-5d3c55bb781e",
+          "01a26e97-2859-73e2-b8d6-2fd2b099d495",
+          "01a26e97-29f1-77dc-9ff4-9dc9fcc3323c",
+          "01a26e97-2b71-724a-a155-6fc2ded24f95",
+          "01a26e97-2d52-77db-8956-4c871ee7de27",
+          "01a26e97-2f06-7540-bf7f-1d365aa752a8"
+        ]
+      }
+    ],
+    "elements": [
+      "Step_01a26e97-23dd-7a4e-b216-5ea358511d92",
+      "Gateway_01a26e97-2562-79ad-9fce-d03b1f69d1be_before",
+      "Step_01a26e97-2562-79ad-9fce-d03b1f69d1be",
+      "Step_01a26e97-26e1-7aab-bcb9-5d3c55bb781e",
+      "Gateway_01a26e97-26e1-7aab-bcb9-5d3c55bb781e_after",
+      "Step_01a26e97-2859-73e2-b8d6-2fd2b099d495",
+      "Gateway_01a26e97-2859-73e2-b8d6-2fd2b099d495_after",
+      "Step_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c",
+      "Gateway_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c_after",
+      "Step_01a26e97-2b71-724a-a155-6fc2ded24f95",
+      "Step_01a26e97-2d52-77db-8956-4c871ee7de27",
+      "Gateway_01a26e97-2d52-77db-8956-4c871ee7de27_after",
+      "Step_01a26e97-2f06-7540-bf7f-1d365aa752a8",
+      "Sequence_Step_01a26e97-23dd-7a4e-b216-5ea358511d92_Gateway_01a26e97-2562-79ad-9fce-d03b1f69d1be_before",
+      "Sequence_Gateway_01a26e97-2562-79ad-9fce-d03b1f69d1be_before_Step_01a26e97-2562-79ad-9fce-d03b1f69d1be",
+      "Sequence_Step_01a26e97-2562-79ad-9fce-d03b1f69d1be_Step_01a26e97-26e1-7aab-bcb9-5d3c55bb781e",
+      "Sequence_Step_01a26e97-26e1-7aab-bcb9-5d3c55bb781e_Gateway_01a26e97-26e1-7aab-bcb9-5d3c55bb781e_after",
+      "Sequence_Gateway_01a26e97-26e1-7aab-bcb9-5d3c55bb781e_after_Step_01a26e97-2859-73e2-b8d6-2fd2b099d495",
+      "Sequence_Step_01a26e97-2859-73e2-b8d6-2fd2b099d495_Gateway_01a26e97-2859-73e2-b8d6-2fd2b099d495_after",
+      "Sequence_Gateway_01a26e97-2859-73e2-b8d6-2fd2b099d495_after_Step_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c",
+      "Sequence_Step_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c_Gateway_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c_after",
+      "Sequence_Gateway_01a26e97-29f1-77dc-9ff4-9dc9fcc3323c_after_Step_01a26e97-2b71-724a-a155-6fc2ded24f95",
+      "Sequence_Step_01a26e97-2b71-724a-a155-6fc2ded24f95_Step_01a26e97-2d52-77db-8956-4c871ee7de27",
+      "Sequence_Step_01a26e97-2d52-77db-8956-4c871ee7de27_Gateway_01a26e97-2d52-77db-8956-4c871ee7de27_after",
+      "Sequence_Gateway_01a26e97-2d52-77db-8956-4c871ee7de27_after_Step_01a26e97-2f06-7540-bf7f-1d365aa752a8"
+    ]
+  }
 }

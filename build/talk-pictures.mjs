@@ -50,12 +50,14 @@ export const TALK_PICTURES = [
 // What a picture is written as: the shape chat.js captions it by, and the server's answer
 // without the fields only the server's own clients read. A flow keeps its file and the elements
 // of it that stand for an entity, which is what chat.js draws it from and links it by, and each
-// node's type, by which chat.js knows a step it must find drawn.
-/** @param {{ shape: string }} request @param {{ title: string | null; mermaid: string; nodes: { node: string; id: string; title: string; type?: string }[]; xml?: string; elements?: { element: string; id: string }[] }} drawn */
+// node's type, by which chat.js knows a step it must find drawn, and the success path, which it
+// draws green from the file's elements the path runs through.
+/** @param {{ shape: string }} request @param {{ title: string | null; mermaid: string; nodes: { node: string; id: string; title: string; type?: string }[]; xml?: string; elements?: { element: string; id: string }[]; success?: { ways: { end: string; steps: string[] }[]; elements?: string[] } }} drawn */
 export const pictureOf = (request, drawn) => ({
   shape: request.shape, title: drawn.title, mermaid: drawn.mermaid,
   nodes: drawn.nodes.map(({ node, id, title, type }) => (typeof drawn.xml === "string" ? { node, id, title, type } : { node, id, title })),
   ...(typeof drawn.xml === "string" ? { xml: drawn.xml, elements: drawn.elements ?? [] } : {}),
+  ...(typeof drawn.xml === "string" && drawn.success ? { success: drawn.success } : {}),
 });
 
 export const pictureJson = (page, name) => page.replace(/index\.html$/, `pictures/${name}.json`);

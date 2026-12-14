@@ -130,5 +130,9 @@
   {
     "en": "The access token each message carries, when the reader chose the chat on Azure",
     "de": "Das Zugriffstoken, das mit jeder Nachricht mitgeschickt wird – wenn Sie Azure als Chat-Host gewählt haben"
+  },
+  {
+    "en": "Whether the visitor turned off the green success path on a flow's diagram",
+    "de": "Ob Sie den grünen Erfolgspfad im Diagramm eines Ablaufs ausgeblendet haben"
   }
 ]
