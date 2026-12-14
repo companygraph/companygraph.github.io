@@ -1,6 +1,6 @@
 {
-  "commit": "9d07e793fa40b7094bdc61e00cf31a7c9218d8ce",
-  "core": "0.75.0",
+  "commit": "496a6dbd5c8c4f5bb56b65a72cfabb8f3f1ddeb8",
+  "core": "0.76.0",
   "root": "Beacon Systems",
   "rootId": "01a04c7b-6b80-7021-b82c-bfedcb24827f",
   "types": [
@@ -2031,7 +2031,8 @@
       "fields": {
         "id": "01a26a19-508d-79c3-bffc-cd3d01a0263c",
         "source": "Local",
-        "kind": "Message sent"
+        "kind": "Message sent",
+        "outcome": "success"
       },
       "sections": [
         {
@@ -2816,6 +2817,7 @@
         "id": "01a26a19-5463-733c-bd9f-0d64cd2db899",
         "source": "Local",
         "kind": "Message sent",
+        "outcome": "success",
         "message-to": "Customer",
         "message": "Credit note"
       },
@@ -3067,7 +3069,8 @@
       "fields": {
         "id": "01a26a19-52d2-72d1-aef1-bb562766dc53",
         "source": "Local",
-        "kind": "End"
+        "kind": "End",
+        "outcome": "success"
       },
       "sections": [],
       "owner": "01a26a19-51b0-7c0c-be4f-bbd345c56162",
