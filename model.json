@@ -1,5 +1,5 @@
 {
-  "commit": "496a6dbd5c8c4f5bb56b65a72cfabb8f3f1ddeb8",
+  "commit": "2cc28a73dd6ddccb861469b304a6055243d949cd",
   "root": "Meta-model",
   "rootId": null,
   "types": [
@@ -72,7 +72,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -108,7 +108,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -264,7 +264,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -294,7 +294,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -555,7 +555,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`domain`",
@@ -591,7 +591,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`domain`",
@@ -809,7 +809,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`kind`",
@@ -875,7 +875,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`kind`",
@@ -1100,7 +1100,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`legal-name`",
@@ -1160,7 +1160,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`legal-name`",
@@ -1373,7 +1373,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`decided`",
@@ -1445,7 +1445,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`decided`",
@@ -1735,7 +1735,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -1765,7 +1765,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -1915,7 +1915,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -1945,7 +1945,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -2095,7 +2095,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -2125,7 +2125,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -2267,7 +2267,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`start`",
@@ -2339,7 +2339,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`start`",
@@ -2558,7 +2558,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -2588,7 +2588,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -2738,7 +2738,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`products`",
@@ -2780,7 +2780,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`products`",
@@ -3124,7 +3124,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`email`",
@@ -3172,7 +3172,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`email`",
@@ -3373,7 +3373,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`owner`",
@@ -3451,7 +3451,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`owner`",
@@ -3831,7 +3831,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`owner`",
@@ -3897,7 +3897,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`owner`",
@@ -4196,7 +4196,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`owner`",
@@ -4238,7 +4238,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`owner`",
@@ -4454,7 +4454,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`legal-basis`",
@@ -4502,7 +4502,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`legal-basis`",
@@ -4713,7 +4713,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`domain`",
@@ -4755,7 +4755,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`domain`",
@@ -4907,7 +4907,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -4943,7 +4943,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -5099,7 +5099,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -5135,7 +5135,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -5291,7 +5291,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`nature`",
@@ -5351,7 +5351,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`nature`",
@@ -5636,7 +5636,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`kind`",
@@ -5672,7 +5672,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`kind`",
@@ -5863,7 +5863,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -5899,7 +5899,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -6055,7 +6055,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`owner`",
@@ -6097,7 +6097,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`owner`",
@@ -6269,7 +6269,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`modality`",
@@ -6323,7 +6323,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`modality`",
@@ -6536,7 +6536,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`requires`",
@@ -6572,7 +6572,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`requires`",
@@ -6748,7 +6748,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`group`",
@@ -6784,7 +6784,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`group`",
@@ -7049,7 +7049,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- The description says what the source holds and whether anything syncs from it. A reader\n  deciding where to make a correction needs both halves, and the second one is what says\n  whether an edit here would survive.\n- The description says what a `source-id` is in the source, where the source issues identifiers\n  — a record key, a directory id, an entry's `id` in a named folder. Without that sentence a\n  `source-id` is an opaque string that only its author can resolve.\n- The page sets `url` where the source has an address a person or a sync could open, and leaves\n  it absent where it has none. A repository with no remote has none, and the empty field says\n  so.\n- The description names the place with authority over the fact, not the place the fact was read.\n  If correcting a page means editing somewhere else first, that somewhere else is the source.",
+          "text": "- The description says what the source holds and whether anything syncs from it. A reader\n  deciding where to make a correction needs both halves, and the second one is what says\n  whether an edit here would survive.\n- The description says what a `source-id` is in the source, where the source issues identifiers\n  — a record key, a directory id, an entry's `id` in a named folder, the reference of a\n  document, the module or package of code. Without that sentence a `source-id` is an opaque\n  string that only its author can resolve.\n- The page sets `url` where the source has an address a person or a sync could open, and leaves\n  it absent where it has none. A repository with no remote has none, and the empty field says\n  so.\n- The description names the place with authority over the fact, not the place the fact was read.\n  If correcting a page means editing somewhere else first, that somewhere else is the source.",
           "tables": []
         },
         {
@@ -7098,7 +7098,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`mechanism`",
@@ -7164,7 +7164,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`mechanism`",
@@ -7340,7 +7340,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`adopted`",
@@ -7382,7 +7382,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`adopted`",
@@ -7544,7 +7544,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`adopted`",
@@ -7592,7 +7592,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`adopted`",
@@ -7780,7 +7780,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a record key, an entry id. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`production`",
@@ -7828,7 +7828,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a record key, an entry id. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`production`",
@@ -8018,7 +8018,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -8048,7 +8048,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -8188,7 +8188,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -8218,7 +8218,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -8368,7 +8368,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ]
               ]
             }
@@ -8398,7 +8398,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ]
             ]
           }
@@ -9356,7 +9356,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`element`",
@@ -9392,7 +9392,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`element`",
@@ -10556,7 +10556,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -10598,7 +10598,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -10760,7 +10760,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`kind`",
@@ -10826,7 +10826,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`kind`",
@@ -11129,7 +11129,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`in-line`",
@@ -11171,7 +11171,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`in-line`",
@@ -11333,7 +11333,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`seats`",
@@ -11369,7 +11369,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`seats`",
@@ -11845,7 +11845,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -11887,7 +11887,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -12049,7 +12049,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`level`",
@@ -12115,7 +12115,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`level`",
@@ -12491,7 +12491,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`rank`",
@@ -12533,7 +12533,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`rank`",
@@ -12697,7 +12697,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`root`",
@@ -12745,7 +12745,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`root`",
@@ -12971,7 +12971,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- `Invariant` is a rule that holds after every command, stated so a test could check it.\n- `Command` is named in the imperative, and an event in the past tense, so the two are never confused.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`; a page written here that code then follows names the code in `## References` as `Implementation`.\n- An event `Emits` names is one whose `emitted-by` is this aggregate.\n- A `Command` in `## State transitions` is written as `## Handled commands` writes it.",
+          "text": "- `Invariant` is a rule that holds after every command, stated so a test could check it.\n- `Command` is named in the imperative, and an event in the past tense, so the two are never confused.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`, where the page of the source names no other identifier; a page written here that code then follows names the code in `## References` as `Implementation`.\n- An event `Emits` names is one whose `emitted-by` is this aggregate.\n- A `Command` in `## State transitions` is written as `## Handled commands` writes it.",
           "tables": []
         },
         {
@@ -13020,7 +13020,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`classification`",
@@ -13068,7 +13068,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`classification`",
@@ -13265,7 +13265,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- The H1 is the business's name, not a service's or a team's: \"Billing\", not \"billing-service\".\n- The purpose names one thing the context leaves to another, so its boundary can be read from its first line.\n- `## Consumes` names each event the context consumes, and `## Relationships` names the context it comes from.\n- `Reaction` says what happens here, not in the context that emitted the event.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`; a page written here that code then follows names the code in `## References` as `Implementation`.",
+          "text": "- The H1 is the business's name, not a service's or a team's: \"Billing\", not \"billing-service\".\n- The purpose names one thing the context leaves to another, so its boundary can be read from its first line.\n- `## Consumes` names each event the context consumes, and `## Relationships` names the context it comes from.\n- `Reaction` says what happens here, not in the context that emitted the event.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`, where the page of the source names no other identifier; a page written here that code then follows names the code in `## References` as `Implementation`.",
           "tables": []
         },
         {
@@ -13316,7 +13316,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`kind`",
@@ -13358,7 +13358,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`kind`",
@@ -13551,7 +13551,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- The meaning says what the thing is in this context, not what a system does with it.\n- `kind` follows Evans's test: if every attribute changed, would it still be the same one? Then it is an entity.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`; a page written here that code then follows names the code in `## References` as `Implementation`.",
+          "text": "- The meaning says what the thing is in this context, not what a system does with it.\n- `kind` follows Evans's test: if every attribute changed, would it still be the same one? Then it is an entity.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`, where the page of the source names no other identifier; a page written here that code then follows names the code in `## References` as `Implementation`.",
           "tables": []
         },
         {
@@ -13602,7 +13602,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`emitted-by`",
@@ -13638,7 +13638,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`emitted-by`",
@@ -13786,7 +13786,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- The H1 is in the past tense and says what happened, not what should happen next.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`; a page written here that code then follows names the code in `## References` as `Implementation`.",
+          "text": "- The H1 is in the past tense and says what happened, not what should happen next.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`, where the page of the source names no other identifier; a page written here that code then follows names the code in `## References` as `Implementation`.",
           "tables": []
         },
         {
@@ -13835,7 +13835,7 @@
                   "`source-id`",
                   "No",
                   "string",
-                  "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                  "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
                 ],
                 [
                   "`refines`",
@@ -13883,7 +13883,7 @@
                 "`source-id`",
                 "No",
                 "string",
-                "The identifier this page has in its source — a directory id, a record key. Absent when the source has none, as a repository does not."
+                "The identifier this page has in its source, as the page of that source says what one is: a directory id, a record key, the reference of a document, or the module or package of code. Absent when the source issues none."
               ],
               [
                 "`refines`",
@@ -14051,7 +14051,7 @@
         },
         {
           "heading": "Writing rules",
-          "text": "- `## Operational principle` is one scenario, told as what happens, not a list of capabilities.\n- Each `## Scenarios` scenario says Given, When and Then, and each step is something a person or the system does or sees.\n- The page lists in `## Uses` every term and event its scenarios mention, and no row there names one they do not.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`; a page written here that code then follows names the code in `## References` as `Implementation`.",
+          "text": "- `## Operational principle` is one scenario, told as what happens, not a list of capabilities.\n- Each `## Scenarios` scenario says Given, When and Then, and each step is something a person or the system does or sees.\n- The page lists in `## Uses` every term and event its scenarios mention, and no row there names one they do not.\n- `source`, on a page drawn from code, names that code, the repository a sync reads, and the module or package is its `source-id`, where the page of the source names no other identifier; a page written here that code then follows names the code in `## References` as `Implementation`.",
           "tables": []
         },
         {

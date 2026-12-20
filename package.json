@@ -25,7 +25,7 @@
     "pin:check": "node pin-check.mjs"
   },
   "dependencies": {
-    "@companygraph/meta-model": "0.104.0",
+    "@companygraph/meta-model": "0.106.0",
     "d3": "7.9.2"
   },
   "devDependencies": {
