@@ -1,6 +1,6 @@
 {
-  "commit": "71b736bd41c13ac1845a24a393372c2da3247a00",
-  "core": "0.76.0",
+  "commit": "ef775e103b0bfab9fa99f1712f2a9834c5c05173",
+  "core": "0.77.0",
   "root": "CompanyGraph",
   "rootId": "01a0c152-e370-71a3-8bba-4bf6458989e1",
   "types": [
