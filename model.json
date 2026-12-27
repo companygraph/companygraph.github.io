@@ -1,5 +1,5 @@
 {
-  "commit": "2cc28a73dd6ddccb861469b304a6055243d949cd",
+  "commit": "5d86d5f8b92c301192d76f7b64a7424a9c1edbdf",
   "root": "Meta-model",
   "rootId": null,
   "types": [
@@ -10167,18 +10167,6 @@
                   "`high`, `medium` or `low`. What stops when it stops."
                 ],
                 [
-                  "`owner`",
-                  "No",
-                  "ref → seat",
-                  "The seat accountable for what the system does for the business, the H1 of a file in `seats/`"
-                ],
-                [
-                  "`operator`",
-                  "No",
-                  "ref → seat",
-                  "The seat that runs it, the H1 of a file in `seats/`"
-                ],
-                [
                   "`processor`",
                   "No",
                   "ref → data-processor",
@@ -10275,18 +10263,6 @@
                 "`high`, `medium` or `low`. What stops when it stops."
               ],
               [
-                "`owner`",
-                "No",
-                "ref → seat",
-                "The seat accountable for what the system does for the business, the H1 of a file in `seats/`"
-              ],
-              [
-                "`operator`",
-                "No",
-                "ref → seat",
-                "The seat that runs it, the H1 of a file in `seats/`"
-              ],
-              [
                 "`processor`",
                 "No",
                 "ref → data-processor",
@@ -10362,6 +10338,11 @@
                   "`## Holds`",
                   "No",
                   "Table. One row per concept this system keeps data of; its columns are declared below."
+                ],
+                [
+                  "`## Seats`",
+                  "No",
+                  "Table. One row per seat held for this system and who holds it; its columns are declared below."
                 ],
                 [
                   "`## References`",
@@ -10441,6 +10422,29 @@
               ]
             },
             {
+              "caption": "`## Seats` is a table with these columns:",
+              "columns": [
+                "Column",
+                "Required",
+                "Type",
+                "Description"
+              ],
+              "rows": [
+                [
+                  "`Seat`",
+                  "Yes",
+                  "ref → seat",
+                  "The seat held for this system, by its canonical name"
+                ],
+                [
+                  "`Held by`",
+                  "No",
+                  "qualifier → profile",
+                  "`seats` lists `Seat`. Who holds the seat for this system, by the profile's canonical name. Blank while nobody does."
+                ]
+              ]
+            },
+            {
               "caption": "`## References` is a table with these columns:",
               "columns": [
                 "Column",
@@ -10493,6 +10497,11 @@
                 "Table. One row per concept this system keeps data of; its columns are declared below."
               ],
               [
+                "`## Seats`",
+                "No",
+                "Table. One row per seat held for this system and who holds it; its columns are declared below."
+              ],
+              [
                 "`## References`",
                 "No",
                 "Table. What a reader can open to learn more about the system; its columns are declared below."
@@ -10502,12 +10511,12 @@
         },
         {
           "heading": "Purpose",
-          "text": "A system answers \"what does this run on, what does it carry, who owns it and what breaks when it stops?\" for whoever plans a replacement, answers for an outage or asks which system masters a customer record. It is the layer below the feature: what IT buys, builds, runs and retires, whatever it is made of. It is not a product, which is what somebody uses on its own, and not a feature, which is what they do with it; a system that gives people something to do realizes a feature, and the feature says what.",
+          "text": "A system answers \"what does this run on, what does it carry, who owns it and what breaks when it stops?\" for whoever plans a replacement, answers for an outage or asks which system masters a customer record. It is the layer below the feature: what IT buys, builds, runs and retires, whatever it is made of. It is not a product, which is what somebody uses on its own, and not a feature, which is what they do with it; a system that gives people something to do realizes a feature, and the feature says what. Which seats a company holds for a system is its own to say: each is a page in `seats/`, and `## Seats` names the ones held for this system, with who holds each or nobody yet.",
           "tables": []
         },
         {
           "heading": "Writing rules",
-          "text": "- The H1 names the system as the people who run it name it, `Kassensystem`, `Filialsystem`, and\n  never by its vendor alone where a word of their own exists; the vendor goes to `vendor`. An\n  architecture tool's habit of writing both into one name, `Kassensystem – Tillworks Retail`,\n  splits into the H1 and the field. Software a vendor runs and the company only connects to is\n  named as its runners name it, which is the vendor's own name for it, `GitHub`, `Cloud Run`,\n  and `vendor`, or the `processor` where one is named, still says who stands behind it.\n- `vendor` is written only where no `processor` is: a processor is a page with a legal name and a\n  contract on it, and a vendor named beside it is, nearly always, the same party written twice,\n  once in a form nothing resolves. Where the maker is another party than the one the contract is\n  with, a terminal one company makes and an acquirer runs, the tagline names the maker, as a\n  word, not a field. A system naming no processor keeps its vendor as a name.\n- The tagline says what the system does and for whom, and claims nothing about how well.\n- `kind` names what sort of system it is, what it is made of and who runs it, not what it is for:\n  a payment terminal is of a kind whose `element` is `device` whatever it runs, and the software on\n  it, where that is a system of its own, is of an application kind and `part-of` the terminal.\n- `realizes` names features of the products staff and customers open, in the words of those\n  features; a system that gives nobody anything to do, a network, a camera, realizes nothing and\n  names its `domain`, or the processes it `serves`, instead.\n- `## Connects to` is written on the system that takes the data. An exchange both ways is two\n  rows, one on each page.\n- `## Holds` names concepts, not tables or files, and one system holds a concept as `master`:\n  the one whose copy the others are copies of. A row with `writes` or `reads` alone is right where\n  the master stands on another system; a concept only one system keeps, as a cache keeps queue\n  jobs, is that system's as `master`.\n- `## Holds` names a concept once per data object the system keeps of it, and once where it keeps\n  none, each at its strongest access: a system that writes a concept reads it too, and a row for\n  each would draw one edge twice.\n- `## Holds` names the data object the system keeps of the concept where one is modeled, and leaves\n  the cell blank where it keeps the concept in no form the model names yet.\n- `## Connects to` names the service the connection calls where one is modeled, in the same row as\n  the interface it goes through.\n- `instance-of` makes a software that runs in several environments one page for the software and\n  one per running copy. The software page carries what is the same wherever it runs: its kind, its owner, what it\n  holds and the master's row among it, the services it provides and the features it realizes. A\n  copy carries what differs where it runs: its platform, its operator, its environment and the\n  connections it takes there, and repeats nothing the software page says.\n- A copy writes no `## Holds` row: the data it keeps is the software's, and a copy that claimed\n  `master` beside the software's row is refused by the one-master rule.\n- `## Connects to` on a copy names what that copy takes data from there: in production the\n  production database, locally the one on the laptop. A connection the software takes everywhere\n  is written on the software page once.\n- The H1 of a copy names the software and its environment as the people who run it say it,\n  `Billing service (production)`, so the two are told apart in every list. A database, a queue or a\n  cache is a system too, and its copies follow the same pattern.\n- `instance-of` names the same software running elsewhere. Another product in the same role, an\n  object store that is one product on a laptop and another in production, is a system of its own,\n  with its own kind, vendor or processor and lifecycle, and the service both provide, `provided-by`\n  both, is what joins them; a copy's `## Connects to` row names the system of its own environment\n  with that service in `Service`.\n- The page states no cost, no license count, no version, no port, no command and no log path.\n  Those move, and a contract register, a configuration database or a runbook holds them;\n  `## References` names the runbook, the log console and the repository whose README carries the\n  commands, one row each, so an agent reading the page finds where to look.",
+          "text": "- The H1 names the system as the people who run it name it, `Kassensystem`, `Filialsystem`, and\n  never by its vendor alone where a word of their own exists; the vendor goes to `vendor`. An\n  architecture tool's habit of writing both into one name, `Kassensystem – Tillworks Retail`,\n  splits into the H1 and the field. Software a vendor runs and the company only connects to is\n  named as its runners name it, which is the vendor's own name for it, `GitHub`, `Cloud Run`,\n  and `vendor`, or the `processor` where one is named, still says who stands behind it.\n- `vendor` is written only where no `processor` is: a processor is a page with a legal name and a\n  contract on it, and a vendor named beside it is, nearly always, the same party written twice,\n  once in a form nothing resolves. Where the maker is another party than the one the contract is\n  with, a terminal one company makes and an acquirer runs, the tagline names the maker, as a\n  word, not a field. A system naming no processor keeps its vendor as a name.\n- The tagline says what the system does and for whom, and claims nothing about how well.\n- `kind` names what sort of system it is, what it is made of and who runs it, not what it is for:\n  a payment terminal is of a kind whose `element` is `device` whatever it runs, and the software on\n  it, where that is a system of its own, is of an application kind and `part-of` the terminal.\n- `realizes` names features of the products staff and customers open, in the words of those\n  features; a system that gives nobody anything to do, a network, a camera, realizes nothing and\n  names its `domain`, or the processes it `serves`, instead.\n- `## Connects to` is written on the system that takes the data. An exchange both ways is two\n  rows, one on each page.\n- `## Holds` names concepts, not tables or files, and one system holds a concept as `master`:\n  the one whose copy the others are copies of. A row with `writes` or `reads` alone is right where\n  the master stands on another system; a concept only one system keeps, as a cache keeps queue\n  jobs, is that system's as `master`.\n- `## Holds` names a concept once per data object the system keeps of it, and once where it keeps\n  none, each at its strongest access: a system that writes a concept reads it too, and a row for\n  each would draw one edge twice.\n- `## Holds` names the data object the system keeps of the concept where one is modeled, and leaves\n  the cell blank where it keeps the concept in no form the model names yet.\n- `## Connects to` names the service the connection calls where one is modeled, in the same row as\n  the interface it goes through.\n- `## Seats` has a row for each seat that answers for this system, whatever the company calls it.\n  Whether the seat is accountable for the system or runs it is said on the seat's page, and a\n  company that tells the two apart writes two seats.\n- `Held by` names one profile: a seat several hold for this system has a row for each, and a pair is\n  written once. It is blank only where nobody holds the seat for this system, whoever holds it\n  elsewhere; why it is open, who will name its holder and who stands in meanwhile is a question's\n  page, not a cell.\n- A copy writes a `## Seats` row only for a seat that differs there, as who runs it may; the rest is\n  the software page's.\n- `instance-of` makes a software that runs in several environments one page for the software and\n  one per running copy. The software page carries what is the same wherever it runs: its kind, its\n  seats, what it holds and the master's row among it, the services it provides and the features it\n  realizes. A copy carries what differs where it runs: its platform, its environment, the seats that\n  differ there and the connections it takes there, and repeats nothing the software page says.\n- A copy writes no `## Holds` row: the data it keeps is the software's, and a copy that claimed\n  `master` beside the software's row is refused by the one-master rule.\n- `## Connects to` on a copy names what that copy takes data from there: in production the\n  production database, locally the one on the laptop. A connection the software takes everywhere\n  is written on the software page once.\n- The H1 of a copy names the software and its environment as the people who run it say it,\n  `Billing service (production)`, so the two are told apart in every list. A database, a queue or a\n  cache is a system too, and its copies follow the same pattern.\n- `instance-of` names the same software running elsewhere. Another product in the same role, an\n  object store that is one product on a laptop and another in production, is a system of its own,\n  with its own kind, vendor or processor and lifecycle, and the service both provide, `provided-by`\n  both, is what joins them; a copy's `## Connects to` row names the system of its own environment\n  with that service in `Service`.\n- The page states no cost, no license count, no version, no port, no command and no log path.\n  Those move, and a contract register, a configuration database or a runbook holds them;\n  `## References` names the runbook, the log console and the repository whose README carries the\n  commands, one row each, so an agent reading the page finds where to look.",
           "tables": []
         },
         {
@@ -15164,6 +15173,24 @@
     },
     {
       "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
+      "to": "01a02f3d-4e30-7b02-9ed7-cc37d8a2aa93",
+      "via": "Seats.Held by",
+      "attrs": {
+        "type": "qualifier → profile"
+      },
+      "label": "Seats.Held by"
+    },
+    {
+      "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
+      "to": "01a0a6a7-53f8-7824-b858-32860e752f35",
+      "via": "Seats.Seat",
+      "attrs": {
+        "type": "ref → seat"
+      },
+      "label": "Seats.Seat"
+    },
+    {
+      "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
       "to": "01a0c233-ae50-7bfb-8010-1e997f829ce3",
       "via": "domain",
       "attrs": {
@@ -15197,24 +15224,6 @@
         "type": "ref → system-kind"
       },
       "label": "kind"
-    },
-    {
-      "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
-      "to": "01a0a6a7-53f8-7824-b858-32860e752f35",
-      "via": "operator",
-      "attrs": {
-        "type": "ref → seat"
-      },
-      "label": "operator"
-    },
-    {
-      "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
-      "to": "01a0a6a7-53f8-7824-b858-32860e752f35",
-      "via": "owner",
-      "attrs": {
-        "type": "ref → seat"
-      },
-      "label": "owner"
     },
     {
       "from": "01a12186-4d00-7c74-84cd-5cde349d9b40",
