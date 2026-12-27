@@ -1,6 +1,6 @@
 {
-  "commit": "2cc28a73dd6ddccb861469b304a6055243d949cd",
-  "core": "0.77.0",
+  "commit": "5d86d5f8b92c301192d76f7b64a7424a9c1edbdf",
+  "core": "0.78.0",
   "root": "Beacon Systems",
   "rootId": "01a04c7b-6b80-7021-b82c-bfedcb24827f",
   "types": [
@@ -6801,12 +6801,44 @@
         "vendor": "Harbor Cloud",
         "lifecycle": "active",
         "criticality": "high",
-        "operator": "Backend Engineer",
         "serves": [
           "Delivery"
         ]
       },
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Backend Engineer",
+                  "Mira Halvorsen"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Backend Engineer",
+                "Mira Halvorsen"
+              ]
+            ]
+          }
+        }
+      ],
       "owner": null,
       "path": "example/model/systems/beacon-cluster.md"
     },
@@ -6822,7 +6854,6 @@
         "kind": "Service",
         "lifecycle": "active",
         "criticality": "high",
-        "owner": "Backend Engineer",
         "part-of": "Beacon cluster",
         "realizes": [
           "Billing run",
@@ -6914,6 +6945,46 @@
                 "Usage record",
                 "",
                 "reads"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Backend Engineer",
+                  "Mira Halvorsen"
+                ],
+                [
+                  "Reviewer",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Backend Engineer",
+                "Mira Halvorsen"
+              ],
+              [
+                "Reviewer",
+                ""
               ]
             ]
           }
@@ -9364,14 +9435,24 @@
     },
     {
       "from": "01a12190-1c1b-7fa5-a0ec-c93888e10d73",
-      "to": "01a12230-f6a8-78e3-8025-fb23ef13317d",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6b8-7e80-74e2-8c05-e4518d7679c9",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": ""
+      }
     },
     {
       "from": "01a12190-1c1b-7fa5-a0ec-c93888e10d73",
       "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
-      "via": "owner",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a02f53-2408-7291-ac16-087fcdee4d71"
+      }
+    },
+    {
+      "from": "01a12190-1c1b-7fa5-a0ec-c93888e10d73",
+      "to": "01a12230-f6a8-78e3-8025-fb23ef13317d",
+      "via": "kind",
       "attrs": {}
     },
     {
@@ -9412,14 +9493,16 @@
     },
     {
       "from": "01a12190-1c52-75a6-acde-c992a62c115a",
-      "to": "01a12230-f6e1-7682-a291-7ed1910422a6",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a02f53-2408-7291-ac16-087fcdee4d71"
+      }
     },
     {
       "from": "01a12190-1c52-75a6-acde-c992a62c115a",
-      "to": "01a0a6b8-7e80-7c97-aab2-32e4469383db",
-      "via": "operator",
+      "to": "01a12230-f6e1-7682-a291-7ed1910422a6",
+      "via": "kind",
       "attrs": {}
     },
     {
